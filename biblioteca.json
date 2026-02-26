@@ -1,0 +1,33 @@
+{
+  "llibres": [
+    {
+      "id": "L001",
+      "titol": "1984",
+      "autor": "George Orwell",
+      "prestat": false
+    },
+    {
+      "id": "L002",
+      "titol": "El Quixot",
+      "autor": "Cervantes",
+      "prestat": false
+    },
+    {
+      "id": "L003",
+      "titol": "Cent anys de solitud",
+      "autor": "García Márquez",
+      "prestat": false
+    }
+  ],
+  "lectors": [
+    {
+      "id": "R001",
+      "nom": "Anna"
+    },
+    {
+      "id": "R002",
+      "nom": "Joan"
+    }
+  ],
+  "prestecs": []
+}
